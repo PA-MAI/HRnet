@@ -1,3 +1,5 @@
+[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/uses-css.svg)](https://forthebadge.com)
+
 # HRNet : Create an employee table app
 
 Welcome to HRnet! This is our company's internal application to create and view employee records.
@@ -65,7 +67,7 @@ npm install
 ### Install external dropdown library
 
  ```bash
-npm install react-drpdwn-ui
+npm install --save react-drpdwn-ui
 ```
 
 #### Display app in dev mode on LOCALHOST:5173
@@ -103,4 +105,3 @@ Adding unit tests (Vitest or Jest)
 ## Licensing
 
 Copyright (C) 2025 by WealthHealth company·
-Released under the terms of the Creative Commons Licence
