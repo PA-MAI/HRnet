@@ -11,13 +11,13 @@ import states from "../../data/states";
 import departements from "../../data/departements";
 
 // Import custom components
-import DatePicker from "../../components/DatePicker";
+import DatePicker from "../../components/PickerDate";
 import Modal from "../../components/Modal";
 
 /**
  * Component for creating a new employee.
  * Renders a form to input employee details and dispatches data to Redux store.
- */
+*/
 export default function CreateEmployee() {
   const dispatch = useDispatch();
   // Local state for form inputs
@@ -32,13 +32,13 @@ export default function CreateEmployee() {
     zipCode: "",
     department: "Sales",
   });
-// Control modal visibility
+  // Control modal visibility
   const [isModalOpen, setIsModalOpen] = useState(false);
 
- /**
+  /**
    * Handles changes for input and dropdown fields.
    * @param {Object} e - Event object from input or dropdown change
-   */
+  */
   const handleChange = (e) => {
     const { id, value } = e.target;
     setFormData((prev) => ({ ...prev, [id]: value }));
@@ -49,7 +49,7 @@ export default function CreateEmployee() {
    * Handles form submission.
    * Dispatches employee data to Redux store and opens confirmation modal.
    * @param {Object} e - Event object from form submission
-   */
+  */
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log("Form submitted with data:", formData);
@@ -63,7 +63,7 @@ export default function CreateEmployee() {
     console.log("Modal closed");
   };
 
- // Convert states and departments into format suitable for <Dropdown />
+  // Convert states and departments into format suitable for <Dropdown />
   const statesOptions = states.map((s) => ({ label: s.name, value: s.abbreviation }));
   const departmentOptions = departements.map((d) => ({ label: d, value: d }));
 

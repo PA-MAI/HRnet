@@ -7,7 +7,7 @@ import store from './Redux/Store';
 import TestDropdown from './pages/Tests/TestDropdown'
 
 import Header from './components/Header'
-import './styles/css/app.css'
+import './styles/css/App.css'
 import CreateEmployee from './pages/Create-Employee/'
 import EmployeeList from './pages/Employee-List/'
 

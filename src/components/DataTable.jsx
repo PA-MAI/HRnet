@@ -42,13 +42,11 @@ export default function DataTable({
   setRowsPerPage,
   currentPage,
   setCurrentPage,
-}) {
+  }) {
   const totalRows = data.length;
   const indexOfLastRow = currentPage * rowsPerPage;
   const indexOfFirstRow = indexOfLastRow - rowsPerPage;
   const currentRows = data.slice(indexOfFirstRow, indexOfLastRow);
-
-
 
   const handleRowsPerPageChange = (e) => {
     setRowsPerPage(Number(e.target.value));
